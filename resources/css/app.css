@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --bg-primary-light: #FFFFFF;
+        /* Pure white background */
+        --bg-secondary-light: #F8F9FA;
+        /* Off-white / very light gray for panels */
+        --accent-gold: #C38B58;
+        /* Same elegant gold */
+        --text-dark-main: #112240;
+        /* Dark blue/almost black for strong text contrast on white */
+        --text-dark-muted: #4A5568;
+        /* Medium gray for secondary text */
+    }
+
+    body {
+        @apply bg-primary text-text-light;
+    }
+}
